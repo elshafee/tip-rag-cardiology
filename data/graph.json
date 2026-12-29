@@ -1,0 +1,17 @@
+{"source":"Paraphrased from the 2023 ESC ACS Guidelines (doi 10.1093/eurheartj/ehad191). NOT yet checked by a clinician.",
+"nodes":{
+"triage_initial":{"name":"Initial triage of chest pain","children":["stemi_suspected","nstemi_suspected"],
+"text":"Initial triage of acute chest pain. Record and interpret a 12-lead ECG within 10 minutes of first medical contact. Take a focused history and check vital signs. Start continuous ECG monitoring with defibrillator capacity. Take blood for high-sensitivity cardiac troponin. Use the ECG to separate suspected STEMI from suspected NSTE-ACS.",
+"required":["ECG","troponin","vital signs"],"forbidden":["fibrinolysis","discharge"]},
+"stemi_suspected":{"name":"Suspected STEMI","children":[],
+"text":"Suspected ST-elevation myocardial infarction (STEMI). Activate the catheterisation laboratory for immediate angiography and primary PCI, aiming for PCI within 120 minutes of diagnosis. If PCI is not possible within 120 minutes, give fibrinolysis within 12 hours of symptom onset. Give antiplatelet therapy with aspirin 150-300 mg and prasugrel 60 mg or ticagrelor 180 mg. Give anticoagulation with unfractionated heparin during PCI. Do not wait for troponin results.",
+"required":["antiplatelet","heparin","PCI"],"forbidden":["discharge","rule-out"]},
+"nstemi_suspected":{"name":"Suspected NSTE-ACS","children":["nstemi_high_risk","nstemi_low_risk"],
+"text":"Suspected non-ST-elevation acute coronary syndrome (NSTE-ACS). Measure high-sensitivity cardiac troponin with the 0/1 h or 0/2 h algorithm. Repeat the 12-lead ECG if symptoms recur. Estimate risk with the GRACE score. Perform echocardiography if the diagnosis is uncertain. Continue rhythm monitoring until NSTEMI is confirmed or excluded.",
+"required":["troponin","ECG","GRACE"],"forbidden":["fibrinolysis","discharge"]},
+"nstemi_high_risk":{"name":"High-risk NSTE-ACS","children":[],
+"text":"High-risk non-ST-elevation acute coronary syndrome (NSTE-ACS), such as confirmed NSTEMI, dynamic ST changes or a GRACE score above 140. Consider early invasive coronary angiography within 24 hours. Perform immediate angiography if there is haemodynamic instability or ongoing pain. Give antiplatelet therapy with aspirin and a P2Y12 inhibitor. Give parenteral anticoagulation with heparin or fondaparinux. Admit to a monitored unit.",
+"required":["antiplatelet","heparin","angiography"],"forbidden":["fibrinolysis","discharge"]},
+"nstemi_low_risk":{"name":"Low-risk NSTE-ACS / rule-out","children":[],
+"text":"Low-risk presentation with rule-out of myocardial infarction by the 0/1 h or 0/2 h high-sensitivity troponin algorithm. Confirm that the ECG is normal and the GRACE score is low. Consider discharge with outpatient follow-up. Arrange non-invasive testing with coronary CT angiography or stress imaging when needed. Advise the patient to return if chest pain recurs.",
+"required":["rule-out","discharge","GRACE"],"forbidden":["fibrinolysis","heparin"]}}}

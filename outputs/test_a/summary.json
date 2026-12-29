@@ -1,0 +1,153 @@
+{
+ "systems": {
+  "baseline_plain": {
+   "adherence_correct": 0.0,
+   "ci": [
+    0.0,
+    3.6
+   ],
+   "f1": 16.9,
+   "claim_support": 7.4,
+   "withheld": 0
+  },
+  "baseline_fmt": {
+   "adherence_correct": 12.0,
+   "ci": [
+    6.4,
+    20.0
+   ],
+   "f1": 26.9,
+   "claim_support": 14.4,
+   "withheld": 0
+  },
+  "tiprag": {
+   "adherence_correct": 55.0,
+   "ci": [
+    44.7,
+    65.0
+   ],
+   "f1": 42.7,
+   "claim_support": 28.4,
+   "withheld": 5,
+   "adherence_selected": 95.0,
+   "routing_correct": 57,
+   "wrong_node_answers": 42
+  },
+  "without_guardrail": {
+   "adherence_correct": 41.0,
+   "ci": [
+    31.3,
+    51.3
+   ],
+   "f1": 44.6,
+   "claim_support": 27.5,
+   "withheld": 0,
+   "adherence_selected": 68.0,
+   "routing_correct": 57,
+   "wrong_node_answers": 43
+  },
+  "without_woa": {
+   "adherence_correct": 59.0,
+   "ci": [
+    48.7,
+    68.7
+   ],
+   "f1": 43.3,
+   "claim_support": 29.8,
+   "withheld": 6,
+   "adherence_selected": 94.0,
+   "routing_correct": 62,
+   "wrong_node_answers": 37
+  },
+  "without_rules": {
+   "adherence_correct": 54.0,
+   "ci": [
+    43.7,
+    64.0
+   ],
+   "f1": 39.9,
+   "claim_support": 31.1,
+   "withheld": 6,
+   "adherence_selected": 94.0,
+   "routing_correct": 58,
+   "wrong_node_answers": 40
+  }
+ },
+ "comparisons": {
+  "tiprag vs baseline_plain": {
+   "wins": 55,
+   "losses": 0,
+   "p": 5.551115123125783e-17,
+   "f1_difference": [
+    25.76,
+    17.76,
+    33.5
+   ]
+  },
+  "tiprag vs baseline_fmt": {
+   "wins": 47,
+   "losses": 4,
+   "p": 2.4163071543625847e-10,
+   "f1_difference": [
+    15.81,
+    7.99,
+    23.63
+   ]
+  },
+  "tiprag vs without_guardrail": {
+   "wins": 14,
+   "losses": 0,
+   "p": 0.0001220703125,
+   "f1_difference": [
+    -1.94,
+    -5.86,
+    1.55
+   ]
+  },
+  "tiprag vs without_woa": {
+   "wins": 1,
+   "losses": 5,
+   "p": 0.21875,
+   "f1_difference": [
+    -0.62,
+    -3.11,
+    1.61
+   ]
+  },
+  "tiprag vs without_rules": {
+   "wins": 13,
+   "losses": 12,
+   "p": 1.0,
+   "f1_difference": [
+    2.74,
+    -2.8,
+    8.54
+   ]
+  },
+  "without_guardrail vs baseline_fmt": {
+   "wins": 33,
+   "losses": 4,
+   "p": 1.0843941709026694e-06,
+   "f1_difference": [
+    17.75,
+    11.16,
+    24.51
+   ]
+  }
+ },
+ "adherent_when_routed_correctly": [
+  53,
+  57
+ ],
+ "intent_accuracy": {
+  "nb_woa": 57,
+  "nb_all_768": 65
+ },
+ "routing_correct_per_node": {
+  "triage_initial": 11,
+  "stemi_suspected": 14,
+  "nstemi_suspected": 6,
+  "nstemi_high_risk": 10,
+  "nstemi_low_risk": 16
+ }
+}

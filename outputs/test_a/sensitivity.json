@@ -1,0 +1,94 @@
+{
+ "woa_seeds": {
+  "tiprag": {
+   "routing_correct": 57,
+   "adherence_correct": 55,
+   "vs_without_woa": {
+    "wins": 1,
+    "losses": 5,
+    "p": 0.21875
+   }
+  },
+  "woa_seed_1": {
+   "routing_correct": 62,
+   "adherence_correct": 59,
+   "vs_without_woa": {
+    "wins": 2,
+    "losses": 2,
+    "p": 1.0
+   }
+  },
+  "woa_seed_2": {
+   "routing_correct": 61,
+   "adherence_correct": 58,
+   "vs_without_woa": {
+    "wins": 1,
+    "losses": 2,
+    "p": 1.0
+   }
+  },
+  "woa_seed_3": {
+   "routing_correct": 60,
+   "adherence_correct": 57,
+   "vs_without_woa": {
+    "wins": 2,
+    "losses": 4,
+    "p": 0.6875
+   }
+  },
+  "woa_seed_4": {
+   "routing_correct": 64,
+   "adherence_correct": 61,
+   "vs_without_woa": {
+    "wins": 2,
+    "losses": 0,
+    "p": 0.5
+   }
+  },
+  "without_woa": {
+   "routing_correct": 62,
+   "adherence_correct": 59,
+   "vs_without_woa": {
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0
+   }
+  }
+ },
+ "generic_feedback": {
+  "retried": 32,
+  "adherence_correct": 51,
+  "named_vs_generic": {
+   "wins": 5,
+   "losses": 1,
+   "p": 0.21875
+  }
+ },
+ "phrase_bootstrap": {
+  "phrases": 29,
+  "tiprag_adherence": [
+   40.9,
+   69.2
+  ],
+  "vs_baseline_plain": {
+   "adherence_difference": [
+    40.8,
+    69.5
+   ],
+   "f1_difference": [
+    13.2,
+    37.5
+   ]
+  },
+  "vs_baseline_fmt": {
+   "adherence_difference": [
+    27.9,
+    58.0
+   ],
+   "f1_difference": [
+    4.5,
+    27.3
+   ]
+  }
+ }
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "TIP-RAG: code and synthetic test cases"
+type: software
+license: MIT
+authors:
+  - {family-names: Elshafee, given-names: Ahmad K.}
+  - {family-names: Abdelsalam, given-names: Mohamed M.}
+  - {family-names: Hassan, given-names: Mohammed K.}

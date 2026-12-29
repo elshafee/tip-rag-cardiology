@@ -1,0 +1,14 @@
+# patient-level data: never commit
+private/
+*mimic*.jsonl
+*.csv
+*.csv.gz
+*.db
+# models, environments, caches
+*.gguf
+.venv*/
+__pycache__/
+.DS_Store
+*.log
+.env
+.claude/

@@ -1,0 +1,148 @@
+{
+ "train": {
+  "open": [
+   "",
+   "Hi, I need some help.",
+   "Sorry, I'm not good at explaining this.",
+   "My wife made me come in.",
+   "I'm 58.",
+   "I'm a 66 year old man.",
+   "I'm 49 and I smoke.",
+   "My mum is 71 and this is about her, I'm writing it as she says it.",
+   "I was at work when this began.",
+   "It started while I was watching TV."
+  ],
+  "noise": [
+   "",
+   "My dad had a heart attack at 60.",
+   "I also have a bit of a cold.",
+   "I ate something spicy last night.",
+   "I take tablets for blood pressure.",
+   "I read online it could be a STEMI and got scared.",
+   "I've been stressed lately.",
+   "My knee has been bad too.",
+   "I don't like hospitals.",
+   "My brother got a stent last year."
+  ],
+  "triage_initial": [
+   "My chest feels tight like a band is wrapped around it.",
+   "There's a pressure in my chest and nobody has looked at me yet.",
+   "I've got an ache behind my breastbone since this morning.",
+   "My chest feels heavy and I just walked in.",
+   "I have a burning feeling in my chest, no tests done so far.",
+   "Something is squeezing in my chest on and off.",
+   "My chest hurts and I get short of breath on the stairs.",
+   "I feel a dull weight on my chest, I only just arrived.",
+   "Chest discomfort for two hours, I'm still in the waiting room.",
+   "I have a funny feeling in my chest and my heart is racing."
+  ],
+  "stemi_suspected": [
+   "It's a crushing pain in my chest and I'm soaked in sweat.",
+   "Like an elephant sitting on me, and my left arm is numb.",
+   "The ambulance crew said the tracing shows ST elevation.",
+   "The ECG has ST-elevation in the front leads and the pain won't stop.",
+   "Worst chest pain of my life, it goes into my jaw and I nearly passed out.",
+   "They printed my ECG and said STEMI, the pain is still there.",
+   "A vice grip on my chest for forty minutes, I'm grey and sweating.",
+   "The doctor said the ST segments are raised in the lower leads.",
+   "Terrible pain in the chest, my arm went numb and I vomited.",
+   "The paramedic called ahead because of ST elevation on the monitor."
+  ],
+  "nstemi_suspected": [
+   "Chest pain comes and goes, and they said the ECG has no ST elevation.",
+   "The ECG was a bit off but not STEMI, and I'm waiting for the first blood result.",
+   "The nurse said the heart tracing shows small T wave changes and took blood.",
+   "Chest pressure at rest, no ST elevation, blood results not back yet.",
+   "They think it could be angina that is getting worse, ECG not clear.",
+   "The pain came at rest three times today and the ECG showed slight ST depression.",
+   "They ruled out the big kind of heart attack on the ECG but want more tests.",
+   "My chest pain is coming on with less and less effort, bloods are pending.",
+   "ECG has flat T waves, they're waiting on the lab.",
+   "Pain eased with the spray, the ECG isn't normal but no ST elevation."
+  ],
+  "nstemi_high_risk": [
+   "No ST elevation, but my troponin came back high.",
+   "The troponin went up between the two blood tests and I still have pain.",
+   "I'm diabetic, I've had two stents, and the heart blood test is raised.",
+   "They said my GRACE score is over 140.",
+   "I'm on dialysis, had bypass surgery, and the troponin is elevated.",
+   "The ECG keeps changing and the troponin is positive.",
+   "The doctor says NSTEMI and that I'm high risk.",
+   "My blood pressure is dropping and the troponin was elevated.",
+   "Chest pain again tonight, second troponin much higher than the first.",
+   "I had a prior heart attack and the lab says troponin is above the limit."
+  ],
+  "nstemi_low_risk": [
+   "Just a short twinge this morning and the tests are all clear.",
+   "ECG normal and troponin negative twice.",
+   "The pain has gone and both blood tests came back fine.",
+   "They said my results are clear and my GRACE score is low.",
+   "Troponin was normal at the start and an hour later, I feel fine now.",
+   "The ECG is normal, the blood test is negative, can I go home?",
+   "It only hurts when I press on it and my tests came back normal.",
+   "Heart attack was ruled out by the bloods, no more pain.",
+   "Both troponins are negative and I'm otherwise healthy.",
+   "A fleeting stab in the chest, gone now, all clear on the tests."
+  ]
+ },
+ "test": {
+  "open": [
+   "",
+   "Hello, can someone advise me?",
+   "I'll keep this quick.",
+   "I'm 62, retired teacher.",
+   "I'm a 54 year old woman.",
+   "My son is typing this for me.",
+   "This came on after lunch."
+  ],
+  "noise": [
+   "",
+   "My uncle died of his heart.",
+   "I've had a cough all week.",
+   "I'm on a statin.",
+   "I barely slept.",
+   "A friend had a STEMI last month so I'm worried.",
+   "My back is sore from gardening."
+  ],
+  "triage_initial": [
+   "There's a tightness across my chest that I can't shake.",
+   "My chest has been uncomfortable since breakfast and I haven't been checked.",
+   "It feels like someone is leaning on my chest.",
+   "I get a cramping sort of pain in the middle of my chest.",
+   "My chest is sore inside and I feel a little breathless.",
+   "I came straight here because my chest feels wrong."
+  ],
+  "stemi_suspected": [
+   "The heart trace shows raised ST segments and I'm in agony.",
+   "A horrible weight on my chest, cold sweat, and pain running down my left arm.",
+   "They told me it's ST elevation in the inferior leads.",
+   "Unbearable chest pain for half an hour, I feel like I'm dying and I'm clammy.",
+   "The crew said STEMI on the ECG and rushed me in.",
+   "My chest is being crushed, the pain is up in my neck and jaw."
+  ],
+  "nstemi_suspected": [
+   "The trace shows ST depression and they've sent off my bloods.",
+   "I get chest pain sitting still now, and the ECG had no ST elevation.",
+   "The ECG has inverted T waves, first lab result still to come.",
+   "They mentioned unstable angina and want to repeat the ECG.",
+   "It isn't a STEMI they say, but they are not sure yet and are waiting for the lab.",
+   "Chest pain woke me twice, the ECG looked slightly abnormal."
+  ],
+  "nstemi_high_risk": [
+   "The troponin is raised and it is still climbing.",
+   "They say it's an NSTEMI and my kidneys are poor as well.",
+   "My GRACE came out at 160.",
+   "The lab found a high troponin, and I've had a bypass before.",
+   "The ST depression keeps coming back and the troponin is positive.",
+   "I feel faint, my pressure is low, and the cardiac enzyme is well up."
+  ],
+  "nstemi_low_risk": [
+   "Both of my troponin results were normal and the ECG looks fine.",
+   "The ache has settled and they found nothing on the bloods or the tracing.",
+   "My second troponin was negative too, so I'd like to go home.",
+   "They say I'm low risk, with a normal ECG.",
+   "A quick jab of pain that never came back, and every test was normal.",
+   "The blood tests don't show a heart attack and I feel well."
+  ]
+ }
+}
